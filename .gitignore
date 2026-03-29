@@ -1,0 +1,16 @@
+# Maven build outputs
+**/target/
+**/dependency-reduced-pom.xml
+
+# IDE files
+**/.idea/
+**/*.iml
+
+# OS files
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini
+
+# Logs
+**/*.log
+**/logs/
